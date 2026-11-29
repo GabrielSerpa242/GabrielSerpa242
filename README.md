@@ -72,13 +72,4 @@ Aprimorar minhas habilidades e desenvolver projetos que unam tecnologia e criati
 <div align="center">
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=GabrielSerpa242&theme=github-compact&hide_border=true&area=true"/>
 </div>
-
----
-
-<div align="center">
-
-**BUILD · LEARN · CREATE**
-
-<sub>Gabriel Serpa © 2026</sub>
-
 </div>
