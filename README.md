@@ -1,113 +1,84 @@
 
-<!-- ================================== -->
-<!--           GABRIEL SERPA            -->
-<!-- ================================== -->
-
 <div align="center">
 
-# Gabriel Serpa
+# GABRIEL SERPA<span style="color:#58A6FF">.</span>
 
-### Software Developer | Data Analyst | Technology Enthusiast
+**Software Developer · Data Analyst · Computer Engineering**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/gabriel-serpa242/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-161B22?style=flat-square&logo=github)](https://github.com/GabrielSerpa242)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram)](https://www.instagram.com/gabriels242/)
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### 👨‍💻 PROFILE
+
+Olá! Sou **Gabriel Marcilio Serpa**, estudante de Engenharia da Computação na UNIVESP e estagiário de TI na SEDUC.
+
+Tenho interesse em desenvolvimento de software, análise de dados e robótica. Gosto de explorar tecnologias e transformar ideias em projetos práticos.
+
+📍 Americana, São Paulo, Brasil  
+🎓 Engenharia da Computação — UNIVESP  
+💼 Estágio em Tecnologia da Informação
+
+</td>
+<td width="42%" valign="top">
+
+### ⚡ FOCUS
+
+- Software Development
+- Data Analytics
+- Python
+- Robotics
+- Automation
+
+### 🎯 CURRENT GOAL
+
+Aprimorar minhas habilidades e desenvolver projetos que unam tecnologia e criatividade.
+
+</td>
+</tr>
+</table>
+
+### 🛠️ TECH STACK
+
+**Languages & Development**
 
 <p>
-  <img src="https://img.shields.io/badge/Desenvolvimento-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Análise_de_Dados-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B" />
-  <img src="https://img.shields.io/badge/Robótica-0D1117?style=for-the-badge&logo=arduino&logoColor=00979D" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git" height="38"/>
 </p>
+
+**Database & Tools**
 
 <p>
-  <a href="https://www.linkedin.com/in/gabriel-serpa242/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/GabrielSerpa242">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/gabriels242/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white" />
-  </a>
+<img src="https://skillicons.dev/icons?i=mysql,github,vscode,linux" height="38"/>
 </p>
 
-</div>
-
 ---
 
-## 👨‍💻 About Me
-
-Olá! Sou **Gabriel Marcilio Serpa**, estudante de Engenharia da
-Computação na UNIVESP, de Americana - SP, Brasil.
-
-Atualmente, atuo como estagiário de TI na SEDUC e estou
-desenvolvendo minhas habilidades em tecnologia e programação.
-
-Tenho interesse em:
-
-- 💻 Desenvolvimento de Software
-- 📊 Análise e Ciência de Dados
-- 🤖 Robótica e Automação
-- 🧠 Inteligência Artificial
-- ⚙️ Soluções tecnológicas
-
-Acredito no aprendizado contínuo e gosto de transformar
-conhecimento em projetos práticos.
-
----
-
-## 🛠️ Technologies & Tools
-
-### Development
-
-<div>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git" />
-</div>
-
-### Database & Data Analysis
-
-<div>
-  <img src="https://skillicons.dev/icons?i=mysql,python" />
-</div>
-
-### Tools & Environment
-
-<div>
-  <img src="https://skillicons.dev/icons?i=github,vscode,linux,jupyter" />
-</div>
-
----
-
-## 📂 Featured Projects
-
-Confira meus repositórios e projetos desenvolvidos:
+### 📊 GITHUB OVERVIEW
 
 <div align="center">
-
-<a href="https://github.com/GabrielSerpa242?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore%20My%20Repositories-161B22?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GabrielSerpa242&theme=github_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GabrielSerpa242&theme=github_dark"/>
 </div>
 
----
-
-## 📊 GitHub Statistics
-
 <div align="center">
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GabrielSerpa242&theme=github_dark" />
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GabrielSerpa242&theme=github_dark" />
-
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=GabrielSerpa242&theme=github-compact&hide_border=true" />
-
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=GabrielSerpa242&theme=github-compact&hide_border=true&area=true"/>
 </div>
 
 ---
 
 <div align="center">
 
-### "Building ideas into technology."
+**BUILD · LEARN · CREATE**
 
-**Gabriel Serpa** · 2026
+<sub>Gabriel Serpa © 2026</sub>
 
 </div>
